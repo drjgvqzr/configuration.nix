@@ -134,6 +134,10 @@
                             ebay.de * 3p-frame noop
                             ebay.de * 3p-script noop
 
+                            ebay.com * 3p-frame noop
+                            ebay.com * 3p-script noop
+
+
                             etsy.com * 3p-frame noop
                             etsy.com * 3p-script noop
 
@@ -185,6 +189,10 @@
 
                             ncore.pro * 3p-frame noop
                             ncore.pro * 3p-script noop
+
+                            elte.hu * 3p-frame noop
+                            elte.hu * 3p-script noop
+
 
                             magyarorszag.hu * 3p-frame noop
                             magyarorszag.hu * 3p-script noop

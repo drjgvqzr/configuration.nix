@@ -247,6 +247,7 @@ in {
             lsblk = "grc lsblk -n -o NAME,FSTYPE,SIZE,MOUNTPOINT";
             wf-recorder = "wf-recorder --audio=alsa_output.pci-0000_00_1f.3.analog-stereo.monitor";
             gpg = "gpg --pinentry-mode loopback";
+            today = "vi (eza -1 --absolute=on --no-quotes -s modified dx/logseq/journals | tail -n 1)";
 
             # === Search / FZF ===
 
