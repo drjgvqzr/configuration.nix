@@ -144,6 +144,7 @@ in {
             qdirstat
             tor-browser
             ungoogled-chromium
+            links2
         ];
     };
     fonts = {
