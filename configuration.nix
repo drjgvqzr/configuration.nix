@@ -636,6 +636,7 @@ in {
                         sponsorblock-minimal
                         thumbfast
                         uosc
+                        webtorrent-mpv-hook
                     ];
                 };
                 neovim = {
