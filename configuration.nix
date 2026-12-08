@@ -144,7 +144,6 @@ in {
             qdirstat
             tor-browser
             ungoogled-chromium
-            links2
         ];
     };
     fonts = {
@@ -165,7 +164,7 @@ in {
         "${
             builtins.fetchTarball {
                 url = "https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz";
-                sha256 = "0x0dcasjli38yabl1dpq4ymg7ixv02hd825676irw5cir8z0r2jx";
+                sha256 = "1hy779fmnzmih2n7splgg0458mf53vsir6zbilhl2lsj992qix67";
             }
         }/nixos"
         ./fish.nix
