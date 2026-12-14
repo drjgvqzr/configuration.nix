@@ -164,7 +164,6 @@ in {
         "${
             builtins.fetchTarball {
                 url = "https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz";
-                #sha256 = "1hy779arstmih2n7splgg0458mf53vsir6zbilhl2lsj992qix67";
             }
         }/nixos"
         ./fish.nix
