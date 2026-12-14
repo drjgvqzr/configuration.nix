@@ -163,8 +163,8 @@ in {
     imports = [
         "${
             builtins.fetchTarball {
-                url = "https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz";
-                sha256 = "1hy779fmnzmih2n7splgg0458mf53vsir6zbilhl2lsj992qix67";
+                url = "https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz";
+                #sha256 = "1hy779arstmih2n7splgg0458mf53vsir6zbilhl2lsj992qix67";
             }
         }/nixos"
         ./fish.nix
@@ -854,7 +854,7 @@ in {
                 colorScheme = "dark";
             };
             qt = {
-                enable = true;
+                enable = false;
                 platformTheme.name = "gtk";
             };
             home = {

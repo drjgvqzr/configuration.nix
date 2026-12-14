@@ -183,6 +183,12 @@
                             messenger.com * 3p-frame noop
                             messenger.com * 3p-script noop
 
+                            simplepay.hu * 3p-frame noop
+                            simplepay.hu * 3p-script noop
+
+                            one.hu 3p-frame noop
+                            one.hu * 3p-script noop
+
                             monkeytype.com * * noop
 
                             mynixos.com * 3p-script noop
