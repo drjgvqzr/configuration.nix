@@ -390,7 +390,7 @@ in {
                                 };
                                 models = [
                                     {
-                                        name = "deepseek-v4.1-flash-1017";
+                                        name = "deepseek-v4.1-flash-1214";
                                         system_prompt_prefix = secret "ai_sysprompt";
                                     }
                                     {
@@ -430,7 +430,7 @@ in {
                                 };
                                 models = [
                                     {
-                                        name = "deepseek-v4.1-flash-1017";
+                                        name = "deepseek-v4.1-flash-1214";
                                         system_prompt_prefix = secret "ai_sysprompt";
                                     }
                                 ];
