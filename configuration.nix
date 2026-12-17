@@ -39,6 +39,7 @@ in {
             autotiling-rs
             bat
             bc
+            bluetui
             calibre
             catdocx
             dash
