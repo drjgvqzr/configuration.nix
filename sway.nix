@@ -7,7 +7,7 @@ in {
         config = {
             assigns = {
                 "KeePassXC" = [{app_id = "org.keepassxc.KeePassXC";}];
-                "Logseq" = [{app_id = "Logseq";}];
+                "Logseq" = [{app_id = "logseq-og";}];
                 "ONLYOFFICE" = [{class = "ONLYOFFICE";}];
                 "fluffychat" = [{app_id = "fluffychat";}];
                 "librewolf" = [{app_id = "librewolf";}];
@@ -99,7 +99,7 @@ in {
 
                 # === Applications ===
                 "mod1+k" = "exec swaymsg '[app_id=\"org.keepassxc.KeePassXC\"] focus' || exec keepassxc ~/dx/Backups/Keepass/keepass.kdbx ; exec swaymsg 'workspace KeePassXC'";
-                "mod1+l" = "exec swaymsg '[app_id=\"Logseq\"] focus' || exec logseq ; exec swaymsg 'workspace Logseq'";
+                "mod1+l" = "exec swaymsg '[app_id=\"logseq-og\"] focus' || exec logseq-og ; exec swaymsg 'workspace Logseq'";
                 "mod1+o" = "exec swaymsg '[class=\"ONLYOFFICE\"] focus' || exec onlyoffice-desktopeditors ; exec swaymsg 'workspace ONLYOFFICE'";
                 "mod1+s" = "exec swaymsg '[app_id=\"fluffychat\"] focus' || exec fluffychat ; exec swaymsg 'workspace fluffychat'";
                 "mod1+w" = "exec swaymsg '[app_id=\"librewolf\"] focus' || exec librewolf ; exec swaymsg 'workspace librewolf'";
@@ -118,7 +118,7 @@ in {
                 {command = "autotiling-rs";}
                 {command = "fluffychat";}
                 {command = "librewolf";}
-                {command = "logseq";}
+                {command = "logseq-og";}
                 {command = "mako";}
             ];
             window = {
