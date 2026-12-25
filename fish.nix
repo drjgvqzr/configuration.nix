@@ -184,6 +184,7 @@ in {
             ydp = "yt-dlp -o \"%(playlist_index)s - %(title)s.%(ext)s\"";
             ydap = "yt-dlp -x -o \"%(playlist_index)s - %(title)s.%(ext)s\"";
             porn = "mpv --shuffle ~/px/basketweaving/gif";
+            nb = "newsboat";
 
             # === Translate ===
             t = "trans";
