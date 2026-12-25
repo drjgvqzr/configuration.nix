@@ -614,6 +614,7 @@ in {
                         "\\" = "show-progress";
                         b = "script-binding sponsorblock_minimal/sponsorblock";
                         g = "script-message playlist-view-toggle";
+                        p = "script-binding webtorrent/toggle-info";
                     };
                     config = {
                         fullscreen = true;
@@ -631,6 +632,7 @@ in {
                     scriptOpts = {
                         sponsorblock_minimal.categories = "sponsor;selfpromo;interaction;intro;outro;preview;hook;music_offtopic;filler";
                         thumbfast.network = "yes";
+                        webtorrent.path = "~/tr/";
                     };
                     scripts = with pkgs.mpvScripts; [
                         mpv-gallery-view
@@ -644,7 +646,7 @@ in {
                     enable = true;
                     defaultEditor = true;
                     viAlias = true;
-                    plugins = with pkgs.vimPlugins; [indentLine lightline-vim nvim-highlight-colors todo-txt-vim Improved-AnsiEsc];
+                    plugins = with pkgs.vimPlugins; [indentLine lightline-vim nvim-highlight-colors Improved-AnsiEsc];
                     initLua = ''
                         vim.o.shada = ""
                         require('nvim-highlight-colors').setup({})'';
